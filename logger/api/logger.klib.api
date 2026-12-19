@@ -1,0 +1,39 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <com.anatero.kmp:logger>
+final enum class com.anatero.kmp.logger/LogLevel : kotlin/Enum<com.anatero.kmp.logger/LogLevel> { // com.anatero.kmp.logger/LogLevel|null[0]
+    enum entry Debug // com.anatero.kmp.logger/LogLevel.Debug|null[0]
+    enum entry Error // com.anatero.kmp.logger/LogLevel.Error|null[0]
+    enum entry Info // com.anatero.kmp.logger/LogLevel.Info|null[0]
+    enum entry Warn // com.anatero.kmp.logger/LogLevel.Warn|null[0]
+
+    final val entries // com.anatero.kmp.logger/LogLevel.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<com.anatero.kmp.logger/LogLevel> // com.anatero.kmp.logger/LogLevel.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): com.anatero.kmp.logger/LogLevel // com.anatero.kmp.logger/LogLevel.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<com.anatero.kmp.logger/LogLevel> // com.anatero.kmp.logger/LogLevel.values|values#static(){}[0]
+}
+
+abstract fun interface com.anatero.kmp.logger/LogSink { // com.anatero.kmp.logger/LogSink|null[0]
+    abstract fun log(com.anatero.kmp.logger/LogLevel, kotlin/String, kotlin/String, kotlin/Throwable?) // com.anatero.kmp.logger/LogSink.log|log(com.anatero.kmp.logger.LogLevel;kotlin.String;kotlin.String;kotlin.Throwable?){}[0]
+}
+
+abstract interface com.anatero.kmp.logger/Logger { // com.anatero.kmp.logger/Logger|null[0]
+    abstract val minLevel // com.anatero.kmp.logger/Logger.minLevel|{}minLevel[0]
+        abstract fun <get-minLevel>(): com.anatero.kmp.logger/LogLevel // com.anatero.kmp.logger/Logger.minLevel.<get-minLevel>|<get-minLevel>(){}[0]
+
+    abstract fun log(com.anatero.kmp.logger/LogLevel, kotlin/String, kotlin/String, kotlin/Throwable?) // com.anatero.kmp.logger/Logger.log|log(com.anatero.kmp.logger.LogLevel;kotlin.String;kotlin.String;kotlin.Throwable?){}[0]
+}
+
+final fun (com.anatero.kmp.logger/Logger).com.anatero.kmp.logger/d(kotlin/String, kotlin/String, kotlin/Throwable? = ...) // com.anatero.kmp.logger/d|d@com.anatero.kmp.logger.Logger(kotlin.String;kotlin.String;kotlin.Throwable?){}[0]
+final fun (com.anatero.kmp.logger/Logger).com.anatero.kmp.logger/e(kotlin/String, kotlin/String, kotlin/Throwable? = ...) // com.anatero.kmp.logger/e|e@com.anatero.kmp.logger.Logger(kotlin.String;kotlin.String;kotlin.Throwable?){}[0]
+final fun (com.anatero.kmp.logger/Logger).com.anatero.kmp.logger/i(kotlin/String, kotlin/String, kotlin/Throwable? = ...) // com.anatero.kmp.logger/i|i@com.anatero.kmp.logger.Logger(kotlin.String;kotlin.String;kotlin.Throwable?){}[0]
+final fun (com.anatero.kmp.logger/Logger).com.anatero.kmp.logger/isLoggable(com.anatero.kmp.logger/LogLevel): kotlin/Boolean // com.anatero.kmp.logger/isLoggable|isLoggable@com.anatero.kmp.logger.Logger(com.anatero.kmp.logger.LogLevel){}[0]
+final fun (com.anatero.kmp.logger/Logger).com.anatero.kmp.logger/w(kotlin/String, kotlin/String, kotlin/Throwable? = ...) // com.anatero.kmp.logger/w|w@com.anatero.kmp.logger.Logger(kotlin.String;kotlin.String;kotlin.Throwable?){}[0]
+final fun com.anatero.kmp.logger/Logger(com.anatero.kmp.logger/LogLevel = ..., kotlin.collections/List<com.anatero.kmp.logger/LogSink> = ...): com.anatero.kmp.logger/Logger // com.anatero.kmp.logger/Logger|Logger(com.anatero.kmp.logger.LogLevel;kotlin.collections.List<com.anatero.kmp.logger.LogSink>){}[0]
+final inline fun (com.anatero.kmp.logger/Logger).com.anatero.kmp.logger/d(kotlin/String, kotlin/Function0<kotlin/String>) // com.anatero.kmp.logger/d|d@com.anatero.kmp.logger.Logger(kotlin.String;kotlin.Function0<kotlin.String>){}[0]

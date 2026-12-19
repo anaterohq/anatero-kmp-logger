@@ -1,0 +1,34 @@
+public final class com/anatero/kmp/logger/LogLevel : java/lang/Enum {
+	public static final field Debug Lcom/anatero/kmp/logger/LogLevel;
+	public static final field Error Lcom/anatero/kmp/logger/LogLevel;
+	public static final field Info Lcom/anatero/kmp/logger/LogLevel;
+	public static final field Warn Lcom/anatero/kmp/logger/LogLevel;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/anatero/kmp/logger/LogLevel;
+	public static fun values ()[Lcom/anatero/kmp/logger/LogLevel;
+}
+
+public abstract interface class com/anatero/kmp/logger/LogSink {
+	public abstract fun log (Lcom/anatero/kmp/logger/LogLevel;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+}
+
+public abstract interface class com/anatero/kmp/logger/Logger {
+	public abstract fun getMinLevel ()Lcom/anatero/kmp/logger/LogLevel;
+	public abstract fun log (Lcom/anatero/kmp/logger/LogLevel;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+}
+
+public final class com/anatero/kmp/logger/LoggerKt {
+	public static final fun Logger (Lcom/anatero/kmp/logger/LogLevel;Ljava/util/List;)Lcom/anatero/kmp/logger/Logger;
+	public static synthetic fun Logger$default (Lcom/anatero/kmp/logger/LogLevel;Ljava/util/List;ILjava/lang/Object;)Lcom/anatero/kmp/logger/Logger;
+	public static final fun d (Lcom/anatero/kmp/logger/Logger;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+	public static final fun d (Lcom/anatero/kmp/logger/Logger;Ljava/lang/String;Lkotlin/jvm/functions/Function0;)V
+	public static synthetic fun d$default (Lcom/anatero/kmp/logger/Logger;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;ILjava/lang/Object;)V
+	public static final fun e (Lcom/anatero/kmp/logger/Logger;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+	public static synthetic fun e$default (Lcom/anatero/kmp/logger/Logger;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;ILjava/lang/Object;)V
+	public static final fun i (Lcom/anatero/kmp/logger/Logger;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+	public static synthetic fun i$default (Lcom/anatero/kmp/logger/Logger;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;ILjava/lang/Object;)V
+	public static final fun isLoggable (Lcom/anatero/kmp/logger/Logger;Lcom/anatero/kmp/logger/LogLevel;)Z
+	public static final fun w (Lcom/anatero/kmp/logger/Logger;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+	public static synthetic fun w$default (Lcom/anatero/kmp/logger/Logger;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;ILjava/lang/Object;)V
+}
+
